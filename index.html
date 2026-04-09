@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXAUTOM - Presença Digital & Automação Inteligente</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Transformamos ideias em websites de alta conversão e implementamos automações inteligentes para a sua empresa.">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="antialiased selection:bg-[#25D366] selection:text-black">
+
+    <!-- Canvases for Effects -->
+    <canvas id="canvas-bg"></canvas>
+    <canvas id="canvas-trail"></canvas>
+
+    <!-- 1. Header -->
+    <header
+        class="fixed top-0 w-full bg-[#0b0b0b] border-b border-[#ffffff10] z-50 flex justify-between items-center px-4 md:px-10 transition-all duration-300 shadow-md">
+        <!-- Logo Image -->
+        <a href="#inicio" class="flex items-center overflow-visible h-14 md:h-16 px-4">
+            <img src="assets/logo.png" alt="NEXAUTOM" class="h-full w-auto object-contain scale-[1.1] origin-center pointer-events-none drop-shadow-lg">
+        </a>
+        <!-- Right side CTA -->
+        <div class="hidden md:block">
+            <a href="#contato" class="text-sm font-bold text-black bg-white hover:bg-gray-200 px-6 py-2.5 rounded-full transition-colors">Fale Connosco</a>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="inicio" class="min-h-screen flex items-center justify-center relative px-6 text-center pt-20 pb-12">
+        <div class="absolute inset-0 z-[-1] flex items-center justify-center bg-black/40 overflow-hidden">
+            <video autoplay loop muted playsinline class="absolute w-full h-full object-cover opacity-60 z-[-1]">
+                <source src="assets/Video_principal.mp4" type="video/mp4">
+            </video>
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-[#121212]/50 via-[#121212]/70 to-[#121212] z-0 pointer-events-none">
+            </div>
+        </div>
+
+        <div class="reveal max-w-4xl mx-auto space-y-8 z-10">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight heading-gradient leading-tight">
+                Vamos modernizar a<br class="hidden md:block"> sua empresa hoje?
+            </h1>
+            <p class="text-lg md:text-2xl text-[var(--text-secondary)] max-w-2xl mx-auto font-light">
+                Desenvolvemos as melhores soluções de web design e automação para escalar as suas vendas.
+            </p>
+
+            <div class="pt-6">
+                <!-- WhatsApp Primary Call to Action -->
+                <a href="https://wa.me/+5541996540366" target="_blank" rel="noopener noreferrer"
+                    class="btn-whatsapp inline-flex items-center gap-3 px-8 py-4 rounded-full text-lg shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    Falar com um Especialista
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Projects Section -->
+    <section id="projetos" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="reveal text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4">Transformamos ideias em <br class="hidden md:block"> <span
+                    class="text-gradient">websites de alta conversão.</span></h2>
+            <p class="text-[var(--text-secondary)] max-w-xl mx-auto">Experiências desenhadas estrategicamente para
+                cativar os seus clientes desde o primeiro segundo.</p>
+        </div>
+
+        <!-- Adaptive Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Project Card 1 Placeholder -->
+            <div class="glass-card overflow-hidden group reveal">
+                <a href="https://guilhermesant.github.io/Jane-Doe-Git/index.html" target="_blank" rel="noopener noreferrer" class="block w-full h-64 relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300 z-10 pointer-events-none">
+                    </div>
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover pointer-events-none group-hover:scale-110 transition-transform duration-700">
+                        <source src="assets/website1.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Página completa para sua empresa</h3>
+                    <p class="text-sm text-[var(--text-secondary)]">Design responsivo com guias, formulário de contato, vídeos e mapas de localização.</p>
+                </div>
+            </div>
+
+            <!-- Project Card 2 Placeholder -->
+            <div class="glass-card overflow-hidden group reveal" style="transition-delay: 100ms;">
+                <a href="https://guilhermesant.github.io/layout_landing-page/#" target="_blank" rel="noopener noreferrer" class="block w-full h-64 relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300 z-10 pointer-events-none">
+                    </div>
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover pointer-events-none group-hover:scale-110 transition-transform duration-700">
+                        <source src="assets/website2.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Landing Page Institucional</h3>
+                    <p class="text-sm text-[var(--text-secondary)]">Estilo profissional e 100% responsivo, desenhado para gerar autoridade e maximizar o contato.</p>
+                </div>
+            </div>
+
+            <!-- Project Card 3 Placeholder -->
+            <div class="glass-card overflow-hidden group reveal" style="transition-delay: 200ms;">
+                <a href="https://salaocabelereiro.netlify.app/#home" target="_blank" rel="noopener noreferrer" class="block w-full h-64 relative overflow-hidden">
+                    <div
+                        class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300 z-10 pointer-events-none">
+                    </div>
+                    <video autoplay loop muted playsinline
+                        class="w-full h-full object-cover pointer-events-none group-hover:scale-110 transition-transform duration-700">
+                        <source src="assets/website3.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Site inteligente focado em Agendamento</h3>
+                    <p class="text-sm text-[var(--text-secondary)]">Plataforma dedicada com login próprio e divulgação eficaz dos seus serviços.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. Automations Section (n8n & Social Media) -->
+    <section id="automacoes" class="py-24 px-6 md:px-12 bg-gradient-to-b from-transparent to-[#1a1a1a]/40">
+        <div class="max-w-7xl mx-auto">
+            <div class="reveal text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Automação inteligente para <span
+                        class="text-[#25D366]">escalar o seu negócio.</span></h2>
+                <p class="text-[var(--text-secondary)] max-w-xl mx-auto">Simplifique tarefas repetitivas e ganhe tempo
+                    gerando conteúdo de forma automática.</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <!-- Left: n8n diagram placeholder -->
+                <div class="w-full lg:w-1/2 reveal">
+                    <div
+                        class="glass-card p-6 lg:p-10 flex flex-col justify-center items-center relative overflow-hidden h-[400px]">
+                        <!-- Background glow -->
+                        <div
+                            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-[#ff6c37]/10 blur-[80px] rounded-full">
+                        </div>
+
+                        <div
+                            class="relative z-10 flex flex-col items-center justify-center w-full h-full shadow-lg rounded overflow-hidden">
+                            <div class="absolute top-6 left-1/2 -translate-x-1/2 z-20 w-max max-w-[90%] text-center">
+                                <span class="bg-[#ff6c37] text-white text-xs md:text-sm font-bold px-5 py-2 rounded-full shadow-lg tracking-wide uppercase">Automação Inteligente para o seu negócio</span>
+                            </div>
+                            <video autoplay loop muted playsinline
+                                class="w-full h-full object-contain mix-blend-screen opacity-90 rounded">
+                                <source src="assets/n8n.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Social Media Output -->
+                <div class="w-full lg:w-1/2 flex flex-col justify-center items-center gap-8 reveal" style="transition-delay: 200ms;">
+                    <!-- Descrição Social Media -->
+                    <div class="text-center bg-[#ffffff05] p-6 rounded-2xl border border-[#ffffff10] max-w-lg shadow-lg">
+                        <h3 class="text-lg md:text-xl font-bold mb-2 text-white"><i class="fa-solid fa-robot text-[#25D366] mr-2"></i> Redes Sociais em Piloto Automático</h3>
+                        <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+                            Automação desenhada para as suas redes sociais focada em <strong>tráfego orgânico</strong> e <strong>postagens contínuas</strong>. Mantenha os seus perfis ativos e envolventes com o mínimo de esforço para si ou para a sua empresa.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-3 w-full max-w-lg">
+
+                        <!-- Instagram -->
+                        <div class="flex flex-col items-center gap-2">
+                            <a href="https://www.instagram.com/razormarketingstore/" target="_blank" rel="noopener noreferrer"
+                                class="w-full aspect-[9/16] rounded-2xl overflow-hidden relative border-[3px] border-gray-800 shadow-[0_0_15px_rgba(225,48,108,0.3)] bg-black group hover:scale-[1.03] transition-transform duration-300 cursor-pointer block">
+                                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-1/3 h-3 bg-gray-800 rounded-b-md z-20"></div>
+                                <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover">
+                                    <source src="assets/instagram.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10 pointer-events-none group-hover:opacity-70 transition-opacity"></div>
+                                <div class="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 group-hover:-translate-y-1 transition-transform">
+                                    <i class="fa-brands fa-instagram text-3xl text-white drop-shadow-md"></i>
+                                </div>
+                            </a>
+                            <span class="text-[10px] sm:text-xs font-semibold text-[var(--text-secondary)]">Instagram</span>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <div class="flex flex-col items-center gap-2">
+                            <a href="https://www.linkedin.com/in/guilherme-vinicius-santana/recent-activity/all/" target="_blank" rel="noopener noreferrer"
+                                class="w-full aspect-[9/16] rounded-2xl overflow-hidden relative border-[3px] border-gray-800 shadow-[0_0_15px_rgba(0,119,181,0.3)] bg-black group hover:scale-[1.03] transition-transform duration-300 cursor-pointer block">
+                                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-1/3 h-3 bg-gray-800 rounded-b-md z-20"></div>
+                                <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover">
+                                    <source src="assets/linkedin.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10 pointer-events-none group-hover:opacity-70 transition-opacity"></div>
+                                <div class="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 group-hover:-translate-y-1 transition-transform">
+                                    <i class="fa-brands fa-linkedin text-3xl text-white drop-shadow-md"></i>
+                                </div>
+                            </a>
+                            <span class="text-[10px] sm:text-xs font-semibold text-[var(--text-secondary)]">LinkedIn</span>
+                        </div>
+
+                        <!-- Telegram -->
+                        <div class="flex flex-col items-center gap-2">
+                            <a href="https://t.me/RazorMarketingStore" target="_blank" rel="noopener noreferrer"
+                                class="w-full aspect-[9/16] rounded-2xl overflow-hidden relative border-[3px] border-gray-800 shadow-[0_0_15px_rgba(0,136,204,0.3)] bg-black group hover:scale-[1.03] transition-transform duration-300 cursor-pointer block">
+                                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-1/3 h-3 bg-gray-800 rounded-b-md z-20"></div>
+                                <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover">
+                                    <source src="assets/telegram.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10 pointer-events-none group-hover:opacity-70 transition-opacity"></div>
+                                <div class="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 group-hover:-translate-y-1 transition-transform">
+                                    <i class="fa-brands fa-telegram text-3xl text-white drop-shadow-md"></i>
+                                </div>
+                            </a>
+                            <span class="text-[10px] sm:text-xs font-semibold text-[var(--text-secondary)]">Telegram</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Form Section -->
+    <section id="contato" class="py-24 px-6 md:px-12 relative">
+        <!-- Decoration object -->
+        <div class="absolute top-20 right-20 w-64 h-64 bg-green-500/5 blur-[120px] rounded-full pointer-events-none">
+        </div>
+
+        <div class="max-w-xl mx-auto glass-card p-8 md:p-12 reveal">
+            <div class="text-center mb-8">
+                <i class="fa-solid fa-envelope-open-text text-3xl mb-4 text-[#ffffff80]"></i>
+                <h2 class="text-3xl font-bold mb-2">Pedir uma demonstração</h2>
+                <p class="text-sm text-[var(--text-secondary)]">Agende um horário para entendermos exatamente do que
+                    precisa.</p>
+            </div>
+
+            <form action="https://formsubmit.co/guilherme_vinicius14@live.com" method="POST" class="space-y-5">
+                <!-- Redirect Configuration FormSubmit -->
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="#"> <!-- Consider changing this to a thank you url later -->
+                <input type="hidden" name="_subject" value="Novo Pedido de Demonstração - NEXAUTOM">
+
+                <div class="space-y-1">
+                    <label for="name"
+                        class="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">Nome
+                        Completo *</label>
+                    <input type="text" id="name" name="name" required
+                        class="input-field w-full px-4 py-3 rounded-lg text-sm" placeholder="João Silva">
+                </div>
+
+                <div class="space-y-1">
+                    <label for="email"
+                        class="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">E-mail
+                        *</label>
+                    <input type="email" id="email" name="email" required
+                        class="input-field w-full px-4 py-3 rounded-lg text-sm" placeholder="joao@empresa.com">
+                </div>
+
+                <div class="space-y-1">
+                    <label for="phone"
+                        class="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">Telefone /
+                        WhatsApp *</label>
+                    <input type="tel" id="phone" name="phone" required
+                        class="input-field w-full px-4 py-3 rounded-lg text-sm" placeholder="+351 900 000 000">
+                </div>
+
+                <div class="space-y-1 pb-4">
+                    <label for="message"
+                        class="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">Descrição
+                        Opcional</label>
+                    <textarea id="message" name="message" rows="4"
+                        class="input-field w-full px-4 py-3 rounded-lg text-sm resize-none"
+                        placeholder="Conte-nos brevemente o que procura..."></textarea>
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-white text-black font-bold py-4 rounded-lg hover:bg-gray-200 transition-colors shadow-[0_0_20px_rgba(255,255,255,0.1)] hover:shadow-[0_0_30px_rgba(255,255,255,0.2)]">
+                    Enviar Pedido <i class="fa-solid fa-arrow-right ml-2"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 6. Final CTA Section -->
+    <section class="py-28 px-6 text-center border-t border-[#ffffff0a] reveal relative overflow-hidden">
+        <!-- Glow effect back -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] bg-[#90EE90]/15 blur-[120px] rounded-full z-[-1] pointer-events-none"></div>
+
+        <h2 class="text-3xl md:text-5xl font-bold mb-10">Preparado para transformar a sua presença digital?</h2>
+        <a href="#inicio"
+            class="inline-block bg-[#a7ff83] text-green-950 px-12 py-5 rounded-full font-bold text-xl shadow-[0_5px_30px_rgba(167,255,131,0.4)] hover:shadow-[0_10px_40px_rgba(167,255,131,0.6)] hover:-translate-y-1 transition-all duration-300 animate-pulse">
+            Entre em contacto agora <i class="fa-solid fa-arrow-up ml-2"></i>
+        </a>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer
+        class="glass border-t-0 border-t border-[#ffffff10] py-10 px-6 sm:px-12 flex flex-col md:flex-row items-center justify-between gap-6 relative z-10">
+        <!-- Logo -->
+        <div class="flex items-center justify-center p-2 rounded-lg bg-[#0b0b0b]">
+            <a href="#inicio" class="h-14 flex items-center overflow-visible w-32 justify-center">
+                <img src="assets/logo.png" alt="NEXAUTOM"
+                    class="h-full w-auto object-contain mix-blend-screen scale-[1.1] origin-center pointer-events-none">
+            </a>
+        </div>
+
+        <!-- Links -->
+        <div class="flex items-center gap-6 text-sm font-medium">
+            <a href="https://portifolio-guilherme-react.netlify.app/" target="_blank" rel="noopener noreferrer"
+                class="text-[var(--text-secondary)] hover:text-white transition-colors">Portfólio</a>
+            <a href="https://www.linkedin.com/in/guilherme-vinicius-santana" target="_blank" rel="noopener noreferrer"
+                class="text-[var(--text-secondary)] hover:text-white transition-colors">LinkedIn</a>
+        </div>
+
+        <!-- Copyright -->
+        <div class="text-xs text-[var(--text-secondary)]">
+            Site criado por <span class="text-white">Guilherme Vinícius Santana</span>.
+        </div>
+    </footer>
+
+    <!-- Back to top floating button -->
+    <a href="#inicio" id="back-to-top"
+        class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full bg-white text-black flex items-center justify-center shadow-lg hover:scale-110 hover:bg-gray-200 transition-all">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
